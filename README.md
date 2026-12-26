@@ -1,16 +1,13 @@
-## Hi there 👋
+### Андрей Воронов / Andrey Voronov
 
-<!--
-**AndyVoronov/andyvoronov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Главный аналитик в **АО «Гринатом»** (с 2022) и CTO в **[HookProof](https://hookproof.ru/)** — on-premise платформе для имитации фишинговых атак и обучения сотрудников ИБ.
 
-Here are some ideas to get you started:
+**Над чем работаю:**
+- **HookProof** — архитектура и разработка платформы (фишинг-симуляции, Human Risk Management).
+- **Системный анализ** в корпоративных проектах.
+- **AI-агенты** — автоматизация разработки и B2B-рутины.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Связь:**
+- [hookproof.ru](https://hookproof.ru/)
+- Telegram: [@VoronovAndrey](https://t.me/VoronovAndrey)
+- X: [@AndySmileRu](https://x.com/AndySmileRu)
